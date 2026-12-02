@@ -18,3 +18,4 @@ Width / design / issue / change / result:
 ## Design explanation
 
 ## Questions for Mr. Hinkle
+11/30-i planed out my idea and started getting images ready 
