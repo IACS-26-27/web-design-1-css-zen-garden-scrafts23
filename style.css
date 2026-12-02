@@ -6,26 +6,36 @@
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap');
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #2278b1;
   color: #20242a;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
+  background-image: url(cloud.svg);
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 .page-wrapper {
-  max-width: 60rem;
+  max-width: 80rem;
   margin: auto;
   padding: 1rem;
-  background: #7399ae;
+
 }
 
-h1,
+h1 {
+  font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
 h2,
 h3,
 h4 {
@@ -42,6 +52,4 @@ a:focus-visible {
 }
 
 /* Design the layout and all three sidebar menus yourself. */
-.sidebar {
-  background-color: aqua;
-}
+.sidebar {}
