@@ -1,6 +1,6 @@
 /**********************************
  * Design by: [your GitHub username]
- * Design name: [your design name]
+ * Design name: Kites 
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
@@ -11,6 +11,8 @@
 * {
   box-sizing: border-box;
 }
+
+
 
 body {
   margin: 0;
@@ -36,7 +38,49 @@ h1 {
   font-style: normal;
 }
 
-h2,
+p {
+  font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.summary {
+  background-image: url(pink-kite3.png);
+  width: 800px;
+  background-size: cover;
+  height: 555px;
+  background-repeat: no-repeat;
+  padding-left: 200px;
+  margin-left: 450px;
+  padding-top: 10px;
+
+  p {
+    text-align: center;
+    width: 300px;
+    align-content: center;
+  }
+}
+
+  {}
+
+.preamble {
+  background-color: orangered;
+
+}
+
+.explanation {
+  background-color: yellow;
+}
+
+.participation {
+  background-color: green;
+}
+
+.requirements {
+  background-color: purple;
+}
+
 h3,
 h4 {
   line-height: 1.2;
@@ -53,3 +97,7 @@ a:focus-visible {
 
 /* Design the layout and all three sidebar menus yourself. */
 .sidebar {}
+
+.design-selection {
+  background-color: blue;
+}
