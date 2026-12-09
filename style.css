@@ -7,6 +7,7 @@
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
 @import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&family=Sniglet:wght@400;800&display=swap');
 
 :root {
   font-size: 16px;
@@ -42,10 +43,23 @@ h1 {
   font-style: normal;
 }
 
-p {
+h2 {
   font-family: "Playpen Sans", cursive;
   font-optical-sizing: auto;
   font-weight: <weight>;
+  font-style: normal;
+}
+
+h3 {
+  font-family: "Playpen Sans", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+p {
+  font-family: "Sniglet", system-ui;
+  font-weight: 400;
   font-style: normal;
 }
 
@@ -69,7 +83,11 @@ p {
   {}
 
 .preamble {
-  background-color: orangered;
+  background-image: url(Orange-kite.png);
+  width: 699px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 456px;
 
 }
 
@@ -152,8 +170,34 @@ a:focus-visible {
 }
 
 /* Design the layout and all three sidebar menus yourself. */
-.sidebar {}
 
-.design-selection {
-  background-color: blue;
+aside nav ul {
+  display: inline-grid;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+
+}
+
+aside ul {
+  list-style: none;
+  padding: 0px;
+}
+
+aside li {
+  background-image: url(cloud-1.png);
+  background-size: cover;
+  width: 200px;
+  padding: 5px;
+  font-family: "Sniglet", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  height: 150px;
+
+}
+
+aside li :hover {
+  background-image: url(cloud-2.png);
+  color: pink;
 }
