@@ -197,7 +197,7 @@ aside li {
 
 }
 
-aside li :hover {
+aside li:hover {
   background-image: url(cloud-2.png);
   color: pink;
 }
