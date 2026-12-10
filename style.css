@@ -41,6 +41,8 @@ h1 {
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
+  text-align: center;
+  padding-right: 600px;
 }
 
 h2 {
@@ -48,6 +50,8 @@ h2 {
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
+  text-align: center;
+  padding-right: 500px;
 }
 
 h3 {
@@ -266,15 +270,15 @@ aside li {
   height: 150px;
   color: black;
   text-align: center;
-  padding-left: 50px;
-  padding-right: 50px;
+  padding-left: 52px;
+  padding-right: 52px;
   padding-top: 15px;
 
   a {
     color: black;
     font-style: normal;
     text-decoration: none;
-    font-size: .7rem;
+    font-size: .75rem;
 
 
   }
@@ -292,5 +296,10 @@ aside li {
 
 aside li:hover {
   background-image: url(cloud-2.png);
+  color: white;
+
+  a {
+    color: white;
+  }
 
 }
